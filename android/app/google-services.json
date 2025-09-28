@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878049818950",
+    "project_id": "fittracker-d9cc4",
+    "storage_bucket": "fittracker-d9cc4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878049818950:android:670f87e164a97e04ca4d47",
+        "android_client_info": {
+          "package_name": "com.baihl.saglikli_yasam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyM_kRIJLaWjI-JaHvJsGzHcvsBJbJJj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
